@@ -1,0 +1,12 @@
+{
+  "name": "fuel-price-analysis",
+  "version": "1.0.0",
+  "description": "Global & Asia Fuel Price Analysis — PPT generator",
+  "main": "src/build_ppt.js",
+  "scripts": {
+    "build-ppt": "node src/build_ppt.js"
+  },
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}
